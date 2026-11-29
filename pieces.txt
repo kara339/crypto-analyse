@@ -148,3 +148,13 @@ zelcash
 zcash
 pieverse
 pudgy-penguins
+mx-token
+3jane-usd3
+kaia
+cash-cat
+nkyc-token
+prometeus
+ecomi
+monero
+evaa-protocol
+internet-computer

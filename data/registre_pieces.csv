@@ -59,3 +59,13 @@ date_ajout,coin_id,nom,source,rang_a_l_ajout,capitalisation_a_l_ajout,volume_a_l
 2026-11-22,zcash,Zcash,tendance,11,13485831731,670643769
 2026-11-22,pieverse,Pieverse,tendance,70,894105072,206178130
 2026-11-22,pudgy-penguins,Pudgy Penguins,tendance,130,270626460,51674701
+2026-11-29,mx-token,MX,grosse_capitalisation,198,129474369,1923096
+2026-11-29,3jane-usd3,3Jane USD3,grosse_capitalisation,227,108300744,811461
+2026-11-29,kaia,Kaia,grosse_capitalisation,163,179477215,3310909
+2026-11-29,cash-cat,Cash Cat,capitalisation_moyenne,413,46123669,12497171
+2026-11-29,nkyc-token,NKYC Token,capitalisation_moyenne,562,29592062,120713
+2026-11-29,prometeus,Prom,capitalisation_moyenne,263,84980686,3379750
+2026-11-29,ecomi,ECOMI,capitalisation_moyenne,436,42873335,640292
+2026-11-29,monero,Monero,tendance,14,8090902240,101033093
+2026-11-29,evaa-protocol,EVAA Protocol,tendance,646,24708534,132230606
+2026-11-29,internet-computer,Internet Computer,tendance,64,1085659325,33796965
