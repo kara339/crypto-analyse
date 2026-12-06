@@ -158,3 +158,13 @@ ecomi
 monero
 evaa-protocol
 internet-computer
+sonic-3
+axie-infinity
+rain
+unitas
+zylo-ecosystem
+story-2
+acurast
+ripple
+nervos-network
+quantum-resistant-ledger

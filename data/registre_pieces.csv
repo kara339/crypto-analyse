@@ -69,3 +69,13 @@ date_ajout,coin_id,nom,source,rang_a_l_ajout,capitalisation_a_l_ajout,volume_a_l
 2026-11-29,monero,Monero,tendance,14,8090902240,101033093
 2026-11-29,evaa-protocol,EVAA Protocol,tendance,646,24708534,132230606
 2026-11-29,internet-computer,Internet Computer,tendance,64,1085659325,33796965
+2026-12-06,sonic-3,Sonic,grosse_capitalisation,213,112866107,28811037
+2026-12-06,axie-infinity,Axie Infinity,grosse_capitalisation,234,91153544,21657895
+2026-12-06,rain,Rain,grosse_capitalisation,28,2465153823,3454443
+2026-12-06,unitas,Unitas,capitalisation_moyenne,429,39136013,7581866
+2026-12-06,zylo-ecosystem,Zylo Ecosystem,capitalisation_moyenne,681,20472800,124971
+2026-12-06,story-2,Data Network,capitalisation_moyenne,733,18328711,4408030
+2026-12-06,acurast,Acurast,capitalisation_moyenne,424,39999340,1843394
+2026-12-06,ripple,XRP,tendance,6,48924407312,2613292223
+2026-12-06,nervos-network,Nervos Network,tendance,270,76383619,157315376
+2026-12-06,quantum-resistant-ledger,Quantum Resistant Ledger,tendance,190,127733435,381213
