@@ -79,3 +79,13 @@ date_ajout,coin_id,nom,source,rang_a_l_ajout,capitalisation_a_l_ajout,volume_a_l
 2026-12-06,ripple,XRP,tendance,6,48924407312,2613292223
 2026-12-06,nervos-network,Nervos Network,tendance,270,76383619,157315376
 2026-12-06,quantum-resistant-ledger,Quantum Resistant Ledger,tendance,190,127733435,381213
+2026-12-13,tron,TRON,grosse_capitalisation,9,26293889574,253382126
+2026-12-13,vision-3,Vision,grosse_capitalisation,179,141171090,1420219
+2026-12-13,tezos,Tezos,grosse_capitalisation,136,207298490,2502533
+2026-12-13,elsa,HeyElsa,capitalisation_moyenne,471,34389483,18380903
+2026-12-13,nesa,Nesa,capitalisation_moyenne,595,25148288,1797810
+2026-12-13,iostoken,IOST,capitalisation_moyenne,721,18691057,1749397
+2026-12-13,centrifuge-2,Centrifuge,capitalisation_moyenne,742,17957018,2165555
+2026-12-13,bitway,Bitway,tendance,24,3264934096,25096344
+2026-12-13,pons,Pons,tendance,229,98534893,25760643
+2026-12-13,chainlink,Chainlink,tendance,17,5554533396,96109131

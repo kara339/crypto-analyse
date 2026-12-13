@@ -168,3 +168,13 @@ acurast
 ripple
 nervos-network
 quantum-resistant-ledger
+tron
+vision-3
+tezos
+elsa
+nesa
+iostoken
+centrifuge-2
+bitway
+pons
+chainlink
