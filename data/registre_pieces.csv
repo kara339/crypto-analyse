@@ -89,3 +89,13 @@ date_ajout,coin_id,nom,source,rang_a_l_ajout,capitalisation_a_l_ajout,volume_a_l
 2026-12-13,bitway,Bitway,tendance,24,3264934096,25096344
 2026-12-13,pons,Pons,tendance,229,98534893,25760643
 2026-12-13,chainlink,Chainlink,tendance,17,5554533396,96109131
+2026-12-20,xdce-crowd-sale,XDC Network,grosse_capitalisation,96,496109940,2728658
+2026-12-20,quack-ai,Quack AI,grosse_capitalisation,196,122197595,1226036
+2026-12-20,derive,Derive,grosse_capitalisation,109,369588600,3715265
+2026-12-20,sogni-ai,Sogni AI,capitalisation_moyenne,701,20234173,153004
+2026-12-20,casper-network,Casper Network,capitalisation_moyenne,616,24583992,797203
+2026-12-20,dusk-network,DUSK,capitalisation_moyenne,465,36061369,2359613
+2026-12-20,asset,REAL,capitalisation_moyenne,574,26526874,129189
+2026-12-20,natix-network,NATIX Network,tendance,916,12716447,126742
+2026-12-20,pearl-2,Pearl,tendance,86,607569039,5844453
+2026-12-20,morpho,Morpho,tendance,57,1255706082,25258524

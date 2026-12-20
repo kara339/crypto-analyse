@@ -178,3 +178,13 @@ centrifuge-2
 bitway
 pons
 chainlink
+xdce-crowd-sale
+quack-ai
+derive
+sogni-ai
+casper-network
+dusk-network
+asset
+natix-network
+pearl-2
+morpho
