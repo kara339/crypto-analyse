@@ -99,3 +99,13 @@ date_ajout,coin_id,nom,source,rang_a_l_ajout,capitalisation_a_l_ajout,volume_a_l
 2026-12-20,natix-network,NATIX Network,tendance,916,12716447,126742
 2026-12-20,pearl-2,Pearl,tendance,86,607569039,5844453
 2026-12-20,morpho,Morpho,tendance,57,1255706082,25258524
+2026-12-27,collector-crypt,Collector Crypt,grosse_capitalisation,184,128021641,1442387
+2026-12-27,canton-network,Canton,grosse_capitalisation,23,3657879455,8016694
+2026-12-27,pendle,Pendle,grosse_capitalisation,160,168722164,21539854
+2026-12-27,metamui,MetaMUI,capitalisation_moyenne,706,20213221,406808
+2026-12-27,stp-network,AWE Network,capitalisation_moyenne,255,84251863,1527414
+2026-12-27,fonq,FONQ,capitalisation_moyenne,412,42923550,114140
+2026-12-27,theta-fuel,Theta Fuel,capitalisation_moyenne,400,44477911,297696
+2026-12-27,pi-network,Pi Network,tendance,81,654209172,1854472
+2026-12-27,starknet,Starknet,tendance,97,509635223,126152794
+2026-12-27,official-trump,Official Trump,tendance,122,279010007,28057290

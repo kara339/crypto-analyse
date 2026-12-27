@@ -188,3 +188,13 @@ asset
 natix-network
 pearl-2
 morpho
+collector-crypt
+canton-network
+pendle
+metamui
+stp-network
+fonq
+theta-fuel
+pi-network
+starknet
+official-trump
